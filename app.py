@@ -450,6 +450,10 @@ def main():
         st.session_state.simulation_run = False
 
     if st.session_state.simulation_run:
+        if common_prob + rare_prob + epic_prob + legendary_prob == 0:
+            st.error("Set at least one loot box rarity probability above zero.")
+            return
+
         with st.spinner("Running monetization simulation..."):
             # Create simulator instance
             sim = MonetizationSimulator(
