@@ -1,1 +1,5 @@
-c3RyZWFtbGl0PT0xLjI4LjEKcGxvdGx5PT01LjE3LjAKcGFuZGFzPT0yLjAuMwpudW1weT09MS4yNC4zCnNjaXB5PT0xLjExLjIK
+streamlit==1.28.1
+plotly==5.17.0
+pandas==2.0.3
+numpy==1.24.3
+scipy==1.11.2
